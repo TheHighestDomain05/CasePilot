@@ -1,0 +1,139 @@
+FIRST EVER SaaS — Data Privacy Guideline
+
+Version 1.0 | Internal planning draft | E-commerce resolution management
+
+1. Purpose
+
+Protect client and end-customer information throughout its lifecycle.
+These are proposed requirements, not implemented controls or a public
+privacy notice.
+
+2. Privacy by Design
+
+Prevent risks early; use private defaults; embed privacy into
+architecture; preserve useful functionality; protect the full data
+lifecycle; be transparent; respect individual rights. Review privacy at
+every development milestone.
+
+3. Data inventory and responsibility
+
+Record each data field, purpose, lawful basis, source, authorized
+recipients, storage location and retention period. The merchant will
+typically control its customer data and our SaaS will process it on its
+instructions; we may separately control our own billing and account
+data. Confirm roles contractually.
+
+4. Data minimization
+
+Collect only necessary order references, contact details, case notes,
+refund amounts, dispute references, employee roles and activity records.
+Prefer reference IDs over copies of source records. Do not collect
+customer passwords, OTPs, recovery codes, full card numbers, CVVs or
+banking credentials. Avoid identity documents unless necessary and
+approved. Redact sensitive attachments and notes.
+
+5. Authorized use
+
+Use data for customer issue resolution, account recovery assistance,
+order and payment investigations, chargeback monitoring, authorized
+reporting and security. Do not sell client personal data or repurpose it
+without appropriate authorization and lawful basis.
+
+6. Tenant isolation
+
+Separate each business workspace using company identifiers, server-side
+authorization and database row-level security. Apply isolation to files,
+searches, exports, logs and background jobs. Test that one company
+cannot read or modify another company’s records.
+
+7. Access control
+
+Use established authentication, secure sessions, MFA for privileged
+users and least-privilege roles. Restrict financial approvals, exports
+and sensitive investigations. Revoke access promptly when employees
+leave. Verify customer ownership through approved merchant procedures
+before disclosing sensitive details.
+
+8. Technical security
+
+Use HTTPS/TLS, encryption at rest and encrypted backups. Hash platform
+passwords using established authentication services or appropriate
+password hashing. Store secrets server-side; validate inputs; use
+parameterized SQL; patch dependencies; rate-limit requests; protect file
+uploads. Test backup restoration and restrict administrative access.
+
+9. Niche-specific workflows
+
+Unauthorized purchases: store order and dispute references, findings and
+approved outcomes, not payment credentials. Verify dispute status before
+reimbursement to prevent duplicates. Account recovery: record
+verification outcome, not secret codes. Restrict account changes to
+authorized staff. Returns and refunds: retain only necessary evidence
+and approval records. Mask personal information in customer response
+templates and reports.
+
+10. AI and automation
+
+Send only necessary, minimized data to approved AI providers. Evaluate
+provider retention, training, transfers and contracts. Treat external
+messages as untrusted input. Enforce tenant access and financial rules
+in backend code; require human approval for sensitive actions. Log tool
+actions without secrets. Keep core workflows usable without AI.
+
+11. Third parties
+
+Maintain a provider inventory covering hosting, database, payments,
+shipping, email and AI. Assess security and contracts, limit
+permissions, and review international transfers. Use signed webhooks and
+securely managed API credentials where applicable.
+
+12. Retention and deletion
+
+Set documented retention periods by data category before launch.
+Consider disputes, legal obligations and client contracts. Delete or
+anonymize expired records; apply legal holds when required; define
+backup expiry and account termination procedures. Do not promise
+immediate deletion from backups unless supported.
+
+13. Individual rights and transparency
+
+Provide appropriate access, correction, deletion, objection and export
+processes subject to applicable law. Verify requesters securely and
+route merchant customer requests to the responsible merchant where
+appropriate. Publish accurate privacy notices and maintain data
+processing agreements.
+
+14. Audit and incident response
+
+Record sensitive access, permission changes, exports, financial
+approvals and AI actions. Restrict and protect logs. On suspected
+breach: contain, preserve evidence, assess scope, remediate, notify
+clients and authorities or individuals as required, and document
+lessons. Establish applicable notification deadlines and responsible
+contacts before launch.
+
+15. Development and testing
+
+Use fictional or appropriately anonymized test data. Never put real
+customer records or secrets in public repositories. Separate development
+and production. Test tenant isolation, permissions, deletion, AI
+safeguards, backup recovery and common web vulnerabilities before
+accepting real data.
+
+16. Compliance
+
+Assess Philippine Data Privacy Act (RA 10173), applicable NPC
+requirements and overseas laws such as GDPR where applicable. Obtain
+qualified legal and independent security review before commercial
+deployment. Do not claim certification or compliance without evidence.
+
+17. Launch and ongoing review
+
+Assign a privacy lead; finalize data inventory, retention schedule,
+provider contracts, notices, incident procedures and rights handling.
+Review permissions, vulnerabilities, providers and privacy risks
+regularly and after major changes.
+
+Core commitment: Collect only what is necessary. Access only what is
+authorized. Use data only for legitimate purposes. Protect it throughout
+its lifecycle.

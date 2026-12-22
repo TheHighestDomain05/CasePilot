@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Dashboard.css">
+
+  <title>CasePilot</title>
+</head>
+
+<body>
+  <header>
+  <h1>Case<span>Pilot</span></h1>
+  <h4>Empowers you to resolve better, faster solutions.</h4>
+  </header>
+  <hr>
+
+  <div class="all">
+  <div class="head">
+  <div class="overview-header">
+    <h2>Case Overview</h2>
+
+    <select class="date-filter id=dateFilter">
+      <option value="all">All Time</option>
+      <option value="year">This Year</option>
+      <option value="month">This Month</option>
+      <option value="week">This Week</option>
+      <option value="today">Today</option>
+      <option value="custom">Choose Date</option>
+    </select>
+    <input type="date" id="customDate" hidden>
+  </div>
+
+    <div class="cards">
+    <div class="pending">
+      <svg class="ticket-icon" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor"
+         stroke-width="2" stroke-linecap="round"
+         stroke-linejoin="round">
+
+        <path d="M4 5h16a2 2 0 0 1 2 2v2
+        a3 3 0 0 0 0 6v2a2 2 0 0 1-2 2H4
+        a2 2 0 0 1-2-2v-2a3 3 0 0 0 0-6V7
+        a2 2 0 0 1 2-2Z"/>
+
+        <path d="M13 5v2m0 4v2m0 4v2"/>
+
+    </svg>Pending</div>
+    
+
+    <div class="resolved">
+       <svg class="resolved-icon" viewBox="0 0 24 24"
+             fill="none" stroke="currentColor"
+             stroke-width="2" stroke-linecap="round"
+             stroke-linejoin="round">
+
+            <circle cx="12" cy="12" r="10"/>
+            <path d="m8 12 3 3 5-6"/>
+
+        </svg>Resolved
+    </div>
+
+    <div class="total">
+        <svg class="total-icon" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor"
+         stroke-width="2" stroke-linecap="round"
+         stroke-linejoin="round">
+
+        <path d="m12 2 10 5-10 5L2 7Z"/>
+        <path d="m2 12 10 5 10-5"/>
+        <path d="m2 17 10 5 10-5"/>
+
+    </svg>Total Tickets
+  </div>
+
+    <div class="concession">
+
+    <svg class="concession-icon" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor"
+         stroke-width="2" stroke-linecap="round"
+         stroke-linejoin="round">
+
+        <path d="M20 8V5H5a2 2 0 0 0 0 4h15
+                 a2 2 0 0 1 2 2v8H5a2 2 0 0 1-2-2V7"/>
+
+        <path d="M22 12h-5a2 2 0 0 0 0 4h5"/>
+
+    </svg>Concessions
+    </div>
+
+    <div class="replacement">
+
+    <svg class="replacement-icon" viewBox="0 0 24 24"
+         fill="none" stroke="currentColor"
+         stroke-width="2" stroke-linecap="round"
+         stroke-linejoin="round">
+
+        <path d="M3 7l9-5 9 5-9 5Z"/>
+        <path d="M3 7v10l9 5"/>
+        <path d="M12 12v5"/>
+        <path d="M21 7v4"/>
+        <path d="M22 17a4 4 0 1 0-4 4"/>
+        <path d="M22 13v4h-4"/>
+
+    </svg>Replacements
+      </div>
+
+    </div>
+
+  </div>
+</body>
+</html>

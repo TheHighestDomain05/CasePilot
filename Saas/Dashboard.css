@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@100..1000&display=swap');
+
+body {
+
+  background-color: rgb(194, 245, 252);
+  margin-left: 50px;
+
+}
+
+header {
+  
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+header h1 {
+
+  margin-bottom: 0;
+  font-weight: 700;
+}
+
+header h1 span {
+  color: #087F75;
+}
+
+header h4 {
+
+  margin-top: 2px;
+  margin-left: 5px;
+  font-size: 15px;
+  font-weight: 50;
+}
+
+hr {
+  
+  border: none;
+  height: 1px;
+  background-color: #D1D5DB;
+  margin-right: 30px;
+}
+
+.all {
+
+  font-family: 'DM Sans', sans-serif;
+  
+}
+
+.cards {
+ 
+    display: flex;
+    flex-direction: row;
+    gap: 0px;
+    margin-left: 100px;
+    flex-wrap: wrap;
+
+}
+
+.head h2 {
+
+  margin-left: 120px;
+  font-weight: 100px;
+  color: rgb(49, 45, 45)
+
+}
+
+.overview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  
+  margin-right: 30px;
+}
+
+.date-filter {
+  
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: #334155;
+  margin-right: 347px;
+
+  border: 1px solid #D1D5D8;
+  border-radius: 10px;
+  height: 30px;
+
+  cursor: pointer;
+  outline-color: #087F75;
+}
+
+.date-filter:hover {
+    border-color: #087F75;
+}
+
+.ticket-icon, .resolved-icon, .total-icon, .concession-icon, .replacement-icon {
+    width: 22px;
+    height: 22px;
+    color: #087F75;
+}
+
+.pending, .resolved, .total, .concession, .replacement {
+
+    margin-left: 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background-color: white;
+    color: #6e6e6e;
+    height: 180px;
+    width: 300px;
+    border-radius: 15px;
+    border: 2px solid #E2E8F0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+    padding: 30px;
+    font-weight: 500;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.cards > div:hover {
+    background-color: #F5FFFD;
+    border-color: #087F75;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
