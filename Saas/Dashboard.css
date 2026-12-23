@@ -2,6 +2,10 @@
 
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@100..1000&display=swap');
 
+* {
+    box-sizing: border-box;
+}
+
 body {
 
   background-color: rgb(194, 245, 252);
@@ -48,6 +52,48 @@ hr {
   
 }
 
+.issue-section {
+    width: 100%;
+    padding: 20px;
+    margin: 0 auto;
+    max-width: 1600px;
+}
+
+.issue-categories {
+  
+    display: grid;
+    grid-template-columns: repeat(2, 500px);
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+  
+}
+
+.issue-categories button {
+
+    width: 100%;
+    padding: 25px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.25s ease;
+    outline-color: #087F75;
+    height: 200px;
+    width: 500px;
+
+}
+
+.issue-categories button:hover {
+
+    border-color: #087F75;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+
+}
 .cards {
  
     display: flex;
@@ -70,8 +116,6 @@ hr {
   display: flex;
   justify-content: space-between;
   align-items: center;
-
-  
   margin-right: 30px;
 }
 
